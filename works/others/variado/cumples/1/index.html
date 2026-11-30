@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="theme-color" content="#f7f1e7">
+	<title>Ruth · 19 años construyendo sueños</title>
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+	<style>
+		:root {
+        	--paper: #faf6ed;
+        	--ink: #343c33;
+        	--green: #526b50;
+        	--muted: #6d7468;
+        	--line: #deddd0;
+        	--pink: #e8b8aa
+        }
+
+        * {
+        	box-sizing: border-box
+        }
+
+        body {
+        	margin: 0;
+        	background: var(--paper);
+        	color: var(--ink);
+        	font-family: 'DM Sans', system-ui, sans-serif;
+        	background-image: linear-gradient(#87958113 1px, transparent 1px), linear-gradient(90deg, #87958113 1px, transparent 1px);
+        	background-size: 24px 24px
+        }
+
+        main {
+        	max-width: 960px;
+        	margin: auto;
+        	padding: 24px clamp(16px, 5vw, 48px) 36px
+        }
+
+        .material-symbols-rounded {
+        	font-family: 'Material Symbols Rounded';
+        	font-weight: normal;
+        	font-style: normal;
+        	font-size: 22px;
+        	display: inline-block;
+        	line-height: 1;
+        	white-space: nowrap;
+        	font-feature-settings: 'liga';
+        	-webkit-font-smoothing: antialiased
+        }
+
+        header {
+        	display: flex;
+        	justify-content: space-between;
+        	align-items: center;
+        	gap: 10px;
+        	font-size: 12px;
+        	font-weight: 700;
+        	letter-spacing: .12em;
+        	text-transform: uppercase;
+        	color: var(--green)
+        }
+
+        .brand,
+        .chip {
+        	display: inline-flex;
+        	align-items: center;
+        	gap: 8px
+        }
+
+        .chip {
+        	background: #e7eadf;
+        	border-radius: 100px;
+        	padding: 9px 13px;
+        	letter-spacing: .04em
+        }
+
+        .hero {
+        	text-align: center;
+        	padding: 42px 0 12px
+        }
+
+        .eyebrow {
+        	font-size: 12px;
+        	letter-spacing: .18em;
+        	text-transform: uppercase;
+        	color: var(--green);
+        	font-weight: 700
+        }
+
+        h1,
+        h2 {
+        	font-family: 'Playfair Display', Georgia, serif
+        }
+
+        h1 {
+        	font-size: clamp(42px, 8vw, 82px);
+        	line-height: 1.02;
+        	letter-spacing: -.045em;
+        	margin: 12px 0 16px
+        }
+
+        h1 em {
+        	color: var(--green);
+        	font-style: normal
+        }
+
+        .hero p {
+        	color: var(--muted);
+        	max-width: 520px;
+        	margin: auto;
+        	line-height: 1.7
+        }
+
+        .model {
+        	margin: 24px auto 0;
+        	max-width: 700px;
+        	position: relative
+        }
+
+        .model svg {
+        	width: 100%;
+        	height: auto;
+        	display: block
+        }
+
+        .drawing-label {
+        	display: flex;
+        	justify-content: space-between;
+        	gap: 8px;
+        	color: var(--muted);
+        	font-size: 10px;
+        	letter-spacing: .12em;
+        	text-transform: uppercase;
+        	border-top: 1px solid var(--line);
+        	padding-top: 10px
+        }
+
+        .message {
+        	margin: 32px auto 0;
+        	max-width: 720px;
+        	padding: clamp(20px, 5vw, 38px);
+        	background: #fffaf3;
+        	border: 1px solid var(--line);
+        	border-radius: 28px;
+        	text-align: center;
+        	box-shadow: 0 6px 24px #424a3610
+        }
+
+        .message h2 {
+        	font-size: clamp(25px, 5vw, 36px);
+        	margin: 0 0 14px
+        }
+
+        .message p {
+        	line-height: 1.8;
+        	color: #51594e;
+        	margin: 12px 0
+        }
+
+        .tiles {
+        	display: grid;
+        	grid-template-columns: repeat(3, 1fr);
+        	gap: 12px;
+        	margin: 16px auto;
+        	max-width: 720px
+        }
+
+        .tile {
+        	background: #e9ede3;
+        	border-radius: 20px;
+        	padding: 20px 16px
+        }
+
+        .tile:nth-child(2) {
+        	background: #f3e4d5
+        }
+
+        .tile:nth-child(3) {
+        	background: #f1dfdc
+        }
+
+        .tile .material-symbols-rounded {
+        	font-size: 28px;
+        	color: var(--green)
+        }
+
+        .tile h3 {
+        	font-size: 16px;
+        	margin: 10px 0 5px
+        }
+
+        .tile p {
+        	font-size: 13px;
+        	line-height: 1.5;
+        	margin: 0;
+        	color: #50584c
+        }
+
+        .action {
+        	text-align: center;
+        	margin: 30px 0
+        }
+
+        button {
+        	border: 0;
+        	background: var(--green);
+        	color: white;
+        	border-radius: 100px;
+        	font: 600 15px 'DM Sans', system-ui;
+        	padding: 15px 24px;
+        	display: inline-flex;
+        	align-items: center;
+        	gap: 10px;
+        	cursor: pointer;
+        	box-shadow: 0 4px 10px #526b5030;
+        	transition: transform .2s, background .2s
+        }
+
+        button:hover {
+        	background: #3f573e;
+        	transform: translateY(-2px)
+        }
+
+        button:focus-visible {
+        	outline: 3px solid #a36a58;
+        	outline-offset: 4px
+        }
+
+        .wish {
+        	margin: 18px auto 0;
+        	max-width: 460px;
+        	color: var(--green);
+        	line-height: 1.7;
+        	font-weight: 600
+        }
+
+        .wish[hidden] {
+        	display: none
+        }
+
+        footer {
+        	text-align: center;
+        	color: var(--muted);
+        	font-size: 12px;
+        	letter-spacing: .05em;
+        	padding-top: 18px;
+        	border-top: 1px solid var(--line)
+        }
+
+        .confetti {
+        	position: fixed;
+        	top: -20px;
+        	pointer-events: none;
+        	z-index: 9;
+        	animation: fall 2.6s ease-in forwards
+        }
+
+        @keyframes fall {
+        	to {
+        		transform: translate(var(--drift), 110vh) rotate(620deg);
+        		opacity: .2
+        	}
+        }
+
+        @media(max-width:520px) {
+        	.tiles {
+        		grid-template-columns: 1fr
+        	}
+        	.tile {
+        		display: grid;
+        		grid-template-columns: 36px 1fr;
+        		column-gap: 10px;
+        		padding: 15px
+        	}
+        	.tile .material-symbols-rounded {
+        		grid-row: span 2;
+        		align-self: center
+        	}
+        	.tile h3 {
+        		margin: 0 0 4px
+        	}
+        	header {
+        		letter-spacing: .04em;
+        		font-size: 10px
+        	}
+        	.hero {
+        		padding-top: 36px
+        	}
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+        	*,
+        	*::before,
+        	*::after {
+        		animation: none!important;
+        		transition: none!important
+        	}
+        	.confetti {
+        		display: none
+        	}
+        }
+	</style>
+</head>
+<body>
+	<main>
+		<header><span class="brand"><span class="material-symbols-rounded" aria-hidden="true">architecture</span> Estudio de sueños</span><span class="chip"><span class="material-symbols-rounded" aria-hidden="true">cake</span> Edición 19</span>
+		</header>
+		<section class="hero">
+			<div class="eyebrow">Proyecto especial · Capítulo 19</div>
+			<h1>¡Feliz cumpleaños,<br><em>Ruth!</em></h1>
+			<p>Hoy celebramos tus 19 años y todos los sueños que todavía están por convertirse en realidad.</p>
+		</section>
+		<figure class="model"><svg viewBox="0 0 680 350" role="img" aria-label="Maqueta isométrica de una pequeña ciudad con casas, árboles, edificios y una torre de cumpleaños con el número 19"><defs><filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="9" stdDeviation="9" flood-color="#5b5942" flood-opacity=".18"/></filter><pattern id="windows" width="23" height="30" patternUnits="userSpaceOnUse"><rect x="5" y="5" width="11" height="16" rx="2" fill="#f9e7af"/></pattern></defs><g stroke="#aab3a4" stroke-width="1" stroke-dasharray="5 6" fill="none"><path d="M50 195L340 40 630 195 340 350Z"/><path d="M80 174L340 310 600 174M340 40V310"/></g><g filter="url(#shadow)"><path d="M48 224L340 69 632 224 340 343Z" fill="#c5c9b4"/><path d="M48 207L340 52 632 207 340 326Z" fill="#e5e4d1"/><path d="M48 207L340 326V343L48 224Z" fill="#b8bca5"/><path d="M340 326L632 207V224L340 343Z" fill="#a5ad96"/><path d="M116 176L407 299 443 283 153 157Z" fill="#f9f6eb"/><path d="M234 281L526 153 491 135 199 265Z" fill="#f9f6eb"/>
+                <g stroke="#8f907c" stroke-width="1" stroke-linejoin="round"><path d="M110 166L167 137 224 166 224 217 167 244 110 216Z" fill="#f3dfbe"/><path d="M167 190L224 166V217L167 244Z" fill="#d0b899"/><path d="M102 169L148 116 181 143 232 166 167 199Z" fill="#ad7466"/><path d="M148 116L202 139 232 166 181 143Z" fill="#c98e7c"/><path d="M125 190L145 199V216L125 207Z" fill="#819b91"/><path d="M181 211L199 202V229L181 237Z" fill="#867e68"/></g>
+                <g stroke="#9da48e" stroke-width="1"><path d="M382 57L442 30 500 58 440 86Z" fill="#e5e8d8"/><path d="M382 57L440 86V204L382 175Z" fill="#b7c5ae"/><path d="M440 86L500 58V176L440 204Z" fill="#8da68c"/><path d="M391 72L432 92V188L391 168Z" fill="url(#windows)"/><path d="M448 92L492 71V166L448 187Z" fill="url(#windows)"/></g>
+                <g stroke="#b79a87" stroke-width="1"><path d="M260 131L325 100 390 131 325 163Z" fill="#f7ddd0"/><path d="M260 131L325 163V226L260 194Z" fill="#e9b9a8"/><path d="M325 163L390 131V194L325 226Z" fill="#d79d8b"/><path d="M274 154L308 171V201L274 184Z" fill="#fff3d9"/><path d="M340 173L375 156V186L340 203Z" fill="#fff3d9"/></g><g font-family="Georgia,serif" font-size="53" font-weight="bold" fill="#526b50" text-anchor="middle"><text x="325" y="117">19</text></g><g stroke="#b58a55" stroke-width="3" stroke-linecap="round"><path d="M310 59V38M341 59V38"/></g><g fill="#e3a44d"><path d="M310 35Q299 29 310 17Q320 30 310 35"/><path d="M341 35Q330 29 341 17Q351 30 341 35"/></g>
+                <g stroke="#a4a18b" stroke-width="1"><path d="M375 240L435 209 504 239 444 270Z" fill="#f7ecd3"/><path d="M375 240L444 270V302L375 272Z" fill="#ded2b7"/><path d="M444 270L504 239V271L444 302Z" fill="#bfae91"/><path d="M386 251L429 270V284L386 265Z" fill="#88a39d"/><path d="M455 273L491 255V269L455 288Z" fill="#88a39d"/></g>
+                <g stroke="#746b51" stroke-width="3" stroke-linecap="round"><path d="M83 204V181M238 149V126M535 205V182M565 218V195M285 274V251M335 292V269"/></g><g fill="#819b77"><circle cx="83" cy="177" r="14"/><circle cx="238" cy="122" r="15"/><circle cx="535" cy="177" r="17"/><circle cx="565" cy="191" r="13"/><circle cx="285" cy="246" r="15"/><circle cx="335" cy="264" r="13"/></g><g fill="#a5b99a"><circle cx="78" cy="172" r="8"/><circle cx="232" cy="117" r="8"/><circle cx="529" cy="171" r="10"/><circle cx="560" cy="187" r="7"/><circle cx="280" cy="241" r="8"/><circle cx="330" cy="260" r="7"/></g></g><g fill="#78816f" font-family="monospace" font-size="10" letter-spacing="1"><text x="18" y="100">VISTA 01</text><path d="M18 110H95L130 137" stroke="#78816f" fill="none"/><text x="520" y="30">NUEVOS SUEÑOS</text><path d="M520 40H505L487 53" stroke="#78816f" fill="none"/></g></svg>
+			<figcaption class="drawing-label"><span>Maqueta conceptual · La ciudad de tus sueños</span><span>Escala: sin límites</span></figcaption>
+		</figure>
+		<section class="message">
+			<h2>Un nuevo año, un nuevo plano.</h2>
+			<p>Espero que disfrutes mucho tus 19 años, Ruth. Que esta nueva etapa esté llena de buenos momentos, nuevas ideas y muchas razones para sonreír.</p>
+			<p>Muchos ánimos en tu carrera de Arquitectura y en cada uno de tus proyectos. Que cada plano, maqueta y diseño te acerque un poquito más a lo que quieres lograr. Aunque haya entregas difíciles o maquetas que no salgan a la primera, sigue confiando en ti y en tu creatividad.</p>
+			<p>¡Que sigas cumpliendo muchos años más y construyendo un futuro del que te sientas orgullosa!</p>
+		</section>
+		<section class="tiles" aria-label="Tres deseos para ti">
+			<article class="tile"><span class="material-symbols-rounded" aria-hidden="true">foundation</span>
+				<h3>Bases firmes</h3>
+				<p>Confianza para cada nuevo reto.</p>
+			</article>
+			<article class="tile"><span class="material-symbols-rounded" aria-hidden="true">design_services</span>
+				<h3>Grandes ideas</h3>
+				<p>Creatividad que nunca deje de crecer.</p>
+			</article>
+			<article class="tile"><span class="material-symbols-rounded" aria-hidden="true">location_city</span>
+				<h3>Un gran futuro</h3>
+				<p>Proyectos y sueños hechos realidad.</p>
+			</article>
+		</section>
+		<div class="action"><button id="celebrate" type="button" aria-controls="wish" aria-expanded="false"><span class="material-symbols-rounded" aria-hidden="true">celebration</span> ¡Celebra tus 19!</button>
+			<p class="wish" id="wish" hidden role="status">✨ ¡Pide un deseo! Que este año sea uno de los mejores planos de tu vida. ¡Feliz cumple, Ruth! 🎂</p>
+		</div>
+		<footer>Hecho con cariño · Para una futura arquitecta ♡</footer>
+	</main>
+	<script>
+		const button = document.getElementById('celebrate'),
+        	wish = document.getElementById('wish');
+        button.addEventListener('click', () => {
+        	wish.hidden = false;
+        	button.setAttribute('aria-expanded', 'true');
+        	if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        	const colors = ['#819b77', '#e8b8aa', '#d8b66d', '#b4c5bb', '#c99d84'];
+        	for (let i = 0; i < 75; i++) {
+        		const c = document.createElement('span');
+        		c.className = 'confetti';
+        		c.style.cssText = `left:${Math.random()*100}vw;width:${5+Math.random()*7}px;height:${7+Math.random()*8}px;background:${colors[i%colors.length]};--drift:${Math.random()*220-110}px;animation-delay:${Math.random()*.55}s;border-radius:${i%3===0?'50%':'2px'}`;
+        		document.body.append(c);
+        		setTimeout(() => c.remove(), 3400)
+        	}
+        });
+	</script>
+</body>
+</html>
